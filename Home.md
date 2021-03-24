@@ -1,0 +1,1 @@
+O Sistema de Gestão Alimentar Magaly foi desenvolvido para informatização dos processos relativos à gestão de estoque e alimentar. Além disso, há outros aspectos relevantes para tal gestão, como o cadastro de contratos feitos com fornecedores e a emissão de relatórios para o funcionário (usuário).
